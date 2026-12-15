@@ -58,6 +58,7 @@ h2{font-size:clamp(24px,5vw,40px);font-weight:900;letter-spacing:4px;text-shadow
 .card .nm{font-size:19px;font-weight:800}
 .card .ds{font-size:13.5px;opacity:.8;line-height:1.5}
 .card .key{margin-top:auto;font-size:11px;opacity:.45;border:1px solid currentColor;border-radius:5px;padding:1px 7px}
+@media (max-width:720px){.cards{flex-wrap:nowrap;gap:6px;width:100%;padding:0 6px;box-sizing:border-box;align-items:stretch}.card{flex:1 1 0;width:auto;min-width:0;min-height:0;padding:10px 5px;gap:5px;border-radius:10px}.card .ic{width:48px;height:48px}.card .tag{font-size:9px;letter-spacing:0}.card .nm{font-size:13px;text-align:center;word-break:keep-all}.card .ds{font-size:10.5px;line-height:1.35;text-align:center;word-break:keep-all}.card .key{display:none}}
 @keyframes pop{from{opacity:0;transform:translateY(24px) scale(.9)}}
 .stats{display:grid;grid-template-columns:repeat(2,auto);gap:6px 26px;font-size:16px;text-align:left}
 .stats b{color:#ffd23d;text-align:right;font-variant-numeric:tabular-nums}
@@ -88,7 +89,7 @@ h2{font-size:clamp(24px,5vw,40px);font-weight:900;letter-spacing:4px;text-shadow
   <h1>NEON <span>SWARM</span></h1>
   <div class="sub">공격은 자동입니다. 움직여서 피하고, 조각을 모아 강해지세요.<br>이동: WASD · 방향키 · 화면 드래그</div>
   <div class="row"><button class="btn" id="bStart">시작 (Space)</button><button class="btn alt" id="bShop">강화 상점</button></div>
-  <div class="sub" id="bestLine"></div><div class="sub" style="opacity:.4;font-size:11px">v3</div>
+  <div class="sub" id="bestLine"></div><div class="sub" style="opacity:.4;font-size:11px">v4</div>
 </div>
 
 <div class="ov" id="lvup">
